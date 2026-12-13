@@ -6,7 +6,7 @@
 <title>步步勇者 隱私權政策</title>
 <style>
   :root { --bg:#1b1f3b; --panel:#262b52; --text:#f2f0ff; --dim:#b8b4d8; --gold:#ffd34d; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.75 -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.75 -apple-system, "PingFang TC", "Hiragino Sans", "Noto Sans TC", sans-serif; }
   main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
   h1 { color:var(--gold); font-size:28px; margin:0 0 4px; }
   h2 { color:var(--gold); font-size:19px; margin:32px 0 8px; }
@@ -20,71 +20,84 @@
 <main>
 <p class="dim"><a href="privacy.html">繁體中文</a>　｜　<a href="en/privacy.html">English</a>　｜　<a href="ja/privacy.html">日本語</a></p>
 <h1>步步勇者 隱私權政策</h1>
-<p class="dim">生效日期：2026 年 11 月 12 日　｜　遊戲設計：陳紹楚</p>
+<p class="dim">生效日期：2026 年 12 月 13 日　｜　遊戲設計：陳紹楚　｜　適用 iPhone 與 Android 版</p>
 
 <section>
 <h2>簡單說</h2>
 <ul>
-  <li>你每天的步數記錄只存在你的 iPhone；只有登入 Game Center 時，每週在遊戲裡領取的步數總和會送到每週步數排行榜。</li>
-  <li>為了排行榜和好友對戰，會透過 Apple 的 Game Center 和 iCloud 分享你的遊戲角色資料。</li>
-  <li>我們沒有自己的伺服器，不收集姓名、電話、位置，也不賣任何資料。</li>
-  <li>可選擇看廣告換獎勵，廣告由 Google AdMob 提供，只顯示非個人化廣告。</li>
+  <li>你每天的步數記錄只存在你的手機；只有每週在遊戲裡領取的步數總和會出現在排行榜。</li>
+  <li>為了排行榜、好友和競技場，你取的勇者名字和角色資料會存到雲端（Apple iCloud、Google Firebase），其他玩家看得到。</li>
+  <li>我們不收集真實姓名、電話或精確位置，也不賣任何資料；不追蹤你在其他 App 或網站的活動。</li>
+  <li>為了統計遊戲收入，使用 Google Firebase Analytics 記錄購買、廣告顯示和基本使用情形（見第 7 條）。</li>
+  <li>可選擇看廣告換獎勵，廣告由 Google AdMob 提供，只請求非個人化廣告。</li>
 </ul>
 </section>
 
 <section>
 <h2>1. 步數資料</h2>
-<p>經過你的同意後，App 透過 iPhone 的「動作與健身」功能讀取步數，換算成遊戲裡的金幣、轉蛋券和經驗。步數記錄存在你的裝置上，我們沒有自己的伺服器，也不會賣給任何人。如果你登入 Game Center，每週在遊戲裡領取的步數總和會送到「每週步數」排行榜（見第 3 條）。你可以隨時在 iPhone「設定 &gt; 隱私權與安全性 &gt; 動作與健身」關閉。</p>
+<p>經過你的同意後，App 透過 iPhone 的「動作與健身」或 Android 的「體能活動」權限讀取步數，換算成遊戲裡的金幣、轉蛋券和經驗。</p>
+<p>iPhone 1.0.10 起，經過你的同意，App 也會從「健康」App（HealthKit）讀取 iPhone 和 Apple Watch 自動記錄的步數，和計步器的數字取較多的那個，讓戴手錶走的路也算進去。App 只讀取步數，不會寫入或修改健康資料，也不會讀取其他健康資料。健康資料不會用在廣告或收益統計，不會分享給任何第三方，也不會存到 iCloud。</p>
+<p>每天的步數記錄只存在你的裝置上。每週在遊戲裡領取的步數總和會用在「每週步數」排行榜（見第 3 條）。你可以隨時在手機設定（iPhone 也可以在「健康」App）關閉這些權限。</p>
 </section>
 
 <section>
 <h2>2. 遊戲存檔</h2>
-<p>角色等級、裝備、金幣等遊戲進度存在你的裝置上，並自動備份到<b>你自己的 iCloud 私人空間</b>（Apple 的 CloudKit 私人資料庫）。這份備份只有你本人的 Apple 帳號看得到，我們無法讀取。換手機或重裝 App 時，登入同一個 Apple 帳號即可讀回進度。沒有登入 iCloud 時，進度只存在裝置上。</p>
-</section>
-
-<section>
-<h2>3. Game Center</h2>
-<p>如果你登入 Game Center，App 會把你的戰力、每週步數（遊戲內領取的步數）和對戰積分送到 Apple Game Center 排行榜，其他玩家可以看到你的 Game Center 名稱和分數。Game Center 由 Apple 提供，適用 <a href="https://www.apple.com/tw/legal/privacy/">Apple 隱私權政策</a>。</p>
-</section>
-
-<section>
-<h2>4. 勇者競技場（iCloud 公開資料庫）</h2>
-<p>為了讓朋友和其他玩家挑戰你的分身，App 會把以下資料存到 Apple 的 iCloud CloudKit 公開資料庫：</p>
+<p>角色等級、裝備、金幣等遊戲進度存在你的裝置上，並自動備份：</p>
 <ul>
-  <li>Game Center 玩家識別碼（Apple 為本遊戲產生的編號，不是你的 Apple ID 或電子郵件）</li>
-  <li>遊戲內角色名稱、等級、戰力、對戰積分</li>
-  <li>角色的能力值、裝備、技能和外觀</li>
-  <li>對戰紀錄（誰挑戰誰、結果和積分變化）</li>
-  <li>這週在遊戲裡領取的步數總和（給好友排行榜使用）</li>
-  <li>好友碼，以及好友邀請（誰邀請誰、邀請時間、你的 Game Center 名稱）</li>
+  <li>iPhone：備份到你自己的 iCloud 私人空間（Apple CloudKit 私人資料庫），只有你的 Apple 帳號看得到。</li>
+  <li>iPhone 1.0.7 起與 Android 版：另外備份一份到 Google Firebase（Cloud Firestore），連結到 App 自動建立的匿名帳號編號（不是你的 Apple ID、Google 帳號或電子郵件）。這份備份用於換手機、重裝 App，以及之後的跨平台功能。安全規則只允許你的裝置讀寫自己的備份；開發者只會在處理問題或你要求刪除時查看。</li>
+  <li>Android 版可以選擇「用 Google 帳號保存」：把匿名帳號連結到你的 Google 帳號，換手機時用同一個 Google 帳號就能讀回進度。這時 Firebase 會記錄你的 Google 帳號編號和電子郵件，只用於登入，不會公開，也不會拿來寄信。不連結也可以照常玩、照常記步數。</li>
 </ul>
-<p>如果你開啟通知，App 會在 CloudKit 登記「有人寄好友邀請給我時通知我」，由 Apple 推播到你的裝置。每晚的步數提醒是在你的 iPhone 上排定的，不會傳出任何資料。你可以在遊戲設定或 iPhone「設定 &gt; 通知」關閉。</p>
-<p>這些資料其他玩家可以看到，只用於遊戲對戰。請不要把真實姓名或個人資訊取作角色名稱。</p>
+</section>
+
+<section>
+<h2>3. 排行榜、好友與競技場</h2>
+<p>為了讓其他玩家看到排名、加你好友、挑戰你的分身，App 會把以下資料存到 Apple iCloud CloudKit 公開資料庫和 Google Firebase（Cloud Firestore）：</p>
+<ul>
+  <li>玩家編號：Firebase 匿名帳號編號；iPhone 另有 Game Center 玩家識別碼（Apple 為本遊戲產生的編號，不是你的 Apple ID）</li>
+  <li>你取的勇者名字（不雅字會自動換成 ＊）、等級、戰力、對戰積分、累計賺到的金幣、使用的平台（iPhone／Android）</li>
+  <li>角色的能力值、裝備、技能和外觀</li>
+  <li>這週在遊戲裡領取的步數總和</li>
+  <li>好友碼、好友邀請與加油（誰寄給誰、時間、勇者名字）</li>
+  <li>送給好友的禮物、頭上的植物和果樹（誰送給誰、時間）</li>
+  <li>對戰紀錄（誰挑戰誰、結果和積分變化）</li>
+</ul>
+<p>這些資料其他玩家看得到，只用於遊戲排名和對戰。請不要把真實姓名或個人資訊取作勇者名字。你可以在排行榜或競技場長按玩家來檢舉或封鎖；封鎖名單只存在你的裝置，可以在遊戲設定解除。我們收到檢舉後會盡快處理，必要時移除不當的名字或資料。</p>
+<p>如果你開啟通知，App 會把這台裝置的推播代碼存到 Firebase（iPhone 也會在 CloudKit 登記），讓好友加油、邀請或挑戰你時，由 Apple 或 Google 推播到你的裝置。每晚的步數提醒是在你的手機上排定的，不會傳出任何資料。你可以在遊戲設定或手機設定關閉通知。</p>
+</section>
+
+<section>
+<h2>4. Game Center（iPhone）</h2>
+<p>如果你登入 Game Center，App 會把戰力、每週步數、對戰積分和累計金幣送到 Game Center 排行榜，並回報成就進度。在 Apple 的 Game Center 畫面中，其他玩家會看到你的 Game Center 名稱和分數。Game Center 由 Apple 提供，適用 Apple 隱私權政策。</p>
 </section>
 
 <section>
 <h2>5. 購買</h2>
-<p>App 內購買由 Apple App Store 處理，我們不會取得你的付款資料，只會收到「是否購買成功」。</p>
+<p>App 內購買由 Apple App Store 或 Google Play 處理，我們不會取得你的付款資料，只會收到「是否購買成功」。購買成功時，商品、價格和幣別會記到 Google Firebase Analytics（見第 7 條），用來統計遊戲收入。</p>
 </section>
 
 <section>
 <h2>6. 廣告</h2>
-<p>遊戲裡可以自己選擇「看廣告」換取額外獎勵，廣告由 Google AdMob 提供。我們只請求<b>非個人化廣告</b>，不會要求追蹤你在其他 App 或網站的活動，也不會跳出追蹤授權。Google 可能會收集裝置資訊（例如裝置型號、作業系統、大略地區、廣告互動）用於顯示廣告、計算成效與防止詐騙，詳見 <a href="https://policies.google.com/technologies/ads?hl=zh-TW">Google 廣告隱私權說明</a>。在需要的地區（例如歐洲），App 會先詢問你的同意，你也可以在遊戲「設定 &gt; 廣告隱私設定」修改。</p>
-<p>本遊戲沒有使用第三方分析工具。</p>
+<p>遊戲裡可以自己選擇「看廣告」換取額外獎勵，廣告由 Google AdMob 提供。我們只請求非個人化廣告，不會要求追蹤你在其他 App 或網站的活動。Google 可能會收集裝置資訊（例如裝置型號、作業系統、大略地區、廣告互動、Android 廣告 ID）用於顯示廣告、計算成效與防止詐騙，詳見 <a href="https://policies.google.com/technologies/ads?hl=zh-TW">Google 廣告隱私權說明</a>。iPhone 版在需要的地區（例如歐洲）會先詢問你的同意。</p>
 </section>
 
 <section>
-<h2>7. 兒童</h2>
+<h2>7. 收益統計（Google Firebase Analytics）</h2>
+<p>為了統計遊戲收入，App 使用 Google Firebase Analytics，記錄購買（商品、價格、幣別）、廣告顯示和基本使用情形（例如開啟 App 的次數、裝置型號、作業系統版本、大略地區），並附上 Firebase 為這台裝置產生的隨機識別碼。這些資料不連結到你的勇者名字或帳號，不收集廣告追蹤 ID（iPhone 的 IDFA、Android 的廣告 ID），不用於個人化廣告，也不會跳出追蹤授權。詳見 <a href="https://policies.google.com/technologies/partner-sites?hl=zh-TW">Google 如何使用合作夥伴網站和 App 的資料</a>。</p>
+</section>
+
+<section>
+<h2>8. 兒童</h2>
 <p>本遊戲不針對 13 歲以下兒童設計，也不會刻意收集兒童的個人資料。</p>
 </section>
 
 <section>
-<h2>8. 刪除資料</h2>
-<p>刪除 App 即刪除本機存檔。若要刪除雲端上的分身、對戰紀錄和好友資料，請透過下方聯絡方式告訴我們你的遊戲角色名稱，我們會協助處理。</p>
+<h2>9. 刪除資料</h2>
+<p>刪除 App 即刪除本機存檔。若要刪除雲端上的備份、分身、排行榜、對戰、好友和 Google 帳號連結資料，請寄信到 <a href="mailto:wowow159684123@gmail.com">wowow159684123@gmail.com</a>，附上你的勇者名字和好友碼（在競技場或排行榜頁可以看到），我們會盡快處理。</p>
 </section>
 
 <section>
-<h2>9. 政策更新與聯絡方式</h2>
+<h2>10. 政策更新與聯絡方式</h2>
 <p>政策有變動時會更新本頁並修改生效日期。有任何問題，請寄信到 <a href="mailto:wowow159684123@gmail.com">wowow159684123@gmail.com</a>。</p>
 </section>
 

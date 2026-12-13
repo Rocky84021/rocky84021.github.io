@@ -6,7 +6,7 @@
 <title>Step Hero Privacy Policy</title>
 <style>
   :root { --bg:#1b1f3b; --panel:#262b52; --text:#f2f0ff; --dim:#b8b4d8; --gold:#ffd34d; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.75 -apple-system, sans-serif; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.75 -apple-system, "PingFang TC", "Hiragino Sans", "Noto Sans TC", sans-serif; }
   main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
   h1 { color:var(--gold); font-size:28px; margin:0 0 4px; }
   h2 { color:var(--gold); font-size:19px; margin:32px 0 8px; }
@@ -20,75 +20,87 @@
 <main>
 <p class="dim"><a href="../privacy.html">繁體中文</a>　｜　<a href="../en/privacy.html">English</a>　｜　<a href="../ja/privacy.html">日本語</a></p>
 <h1>Step Hero Privacy Policy</h1>
-<p class="dim">Effective date: November 12, 2026　|　Game design: Shao Chu Chen</p>
+<p class="dim">Effective date: December 13, 2026　｜　Game design: 陳紹楚 (Rocky Chen)　｜　Applies to the iPhone and Android versions</p>
 
 <section>
 <h2>In short</h2>
 <ul>
-  <li>Your daily step records stay on your iPhone. Only when you're signed in to Game Center is your weekly total of steps claimed in the game sent to the Weekly Steps leaderboard.</li>
-  <li>For leaderboards and friend battles, your game character data is shared through Apple's Game Center and iCloud.</li>
-  <li>We don't run our own servers, we don't collect your name, phone number or location, and we never sell any data.</li>
-  <li>You can choose to watch ads for rewards. Ads are provided by Google AdMob, and only non-personalized ads are shown.</li>
+  <li>Your daily step records stay on your phone. Only the total steps you claim in the game each week appear on the leaderboard.</li>
+  <li>For leaderboards, friends and the arena, your hero name and character data are stored in the cloud (Apple iCloud, Google Firebase) and are visible to other players.</li>
+  <li>We don't collect your real name, phone number or precise location, and we never sell data. We don't track your activity across other apps or websites.</li>
+  <li>To measure the game's revenue, Google Firebase Analytics records purchases, ad views and basic usage (see section 7).</li>
+  <li>You can choose to watch ads for rewards. Ads are provided by Google AdMob, and only non-personalized ads are requested.</li>
 </ul>
 </section>
 
 <section>
 <h2>1. Step data</h2>
-<p>With your permission, the app reads your step count through the iPhone's "Motion &amp; Fitness" feature and turns it into in-game gold, gacha tickets and EXP. Step records are stored on your device; we have no servers of our own and never sell them to anyone. If you're signed in to Game Center, your weekly total of steps claimed in the game is sent to the "Weekly Steps" leaderboard (see section 3). You can turn this off at any time under "Settings &gt; Privacy &amp; Security &gt; Motion &amp; Fitness" on your iPhone.</p>
+<p>With your permission, the app reads your step count through "Motion &amp; Fitness" on iPhone or "Physical activity" on Android and turns it into in-game gold, gacha tickets and experience. Daily step records are stored on your device only. The total steps you claim in the game each week are used for the "Weekly Steps" leaderboard (see section 3). You can turn this permission off at any time in your phone's settings.</p>
+<p>From iPhone version 1.0.10, with your permission, the app also reads the steps that your iPhone and Apple Watch record automatically from the Health app (HealthKit), and uses whichever is higher, so walks with your watch count too. The app only reads step count. It never writes or changes health data and doesn't read any other health data. Health data is not used for ads or revenue measurement, is not shared with any third party and is not stored in iCloud. You can turn this off at any time in the Health app or in Settings.</p>
 </section>
 
 <section>
-<h2>2. Game saves</h2>
-<p>Your progress — level, gear, gold and so on — is stored on your device and backed up automatically to <b>your own private iCloud space</b> (Apple's CloudKit private database). Only your Apple Account can see this backup; we cannot read it. On a new phone or after reinstalling the app, sign in with the same Apple Account to restore your progress. If you're not signed in to iCloud, progress is stored on the device only.</p>
-</section>
-
-<section>
-<h2>3. Game Center</h2>
-<p>If you're signed in to Game Center, the app sends your power, weekly steps (steps claimed in the game) and arena rating to Apple Game Center leaderboards. Other players can see your Game Center name and scores. Game Center is provided by Apple and is covered by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
-</section>
-
-<section>
-<h2>4. Hero Arena (iCloud public database)</h2>
-<p>So that friends and other players can challenge your clone, the app stores the following in Apple's iCloud CloudKit public database:</p>
+<h2>2. Game save</h2>
+<p>Your progress (level, gear, gold and so on) is stored on your device and backed up automatically:</p>
 <ul>
-  <li>Your Game Center player identifier (a number Apple generates for this game — not your Apple Account or email address)</li>
-  <li>Your in-game character name, level, power and arena rating</li>
-  <li>Your character's stats, gear, skills and appearance</li>
-  <li>Battle records (who challenged whom, the result and rating changes)</li>
-  <li>The total steps you claimed in the game this week (for the friends leaderboard)</li>
-  <li>Your friend code and friend requests (who invited whom, when, and your Game Center name)</li>
+  <li>iPhone: to your own private iCloud space (Apple CloudKit private database), visible only to your Apple account.</li>
+  <li>iPhone 1.0.7 and later, and Android: a copy is also stored in Google Firebase (Cloud Firestore), linked to an anonymous account ID the app creates for you (not your Apple ID, Google account or email). It's used when you change phones or reinstall, and for cross-platform features. Security rules only let your device read and write your own backup; the developer only looks at it to fix problems or to handle your deletion request.</li>
+  <li>On Android you can choose "Save with Google account", which links the anonymous account to your Google account so you can restore progress on a new phone. Firebase then records your Google account ID and email address, used only for sign-in. They are never shown to other players or used to send you email. You can play and count steps as usual without linking.</li>
 </ul>
-<p>If you turn on notifications, the app registers a CloudKit subscription so Apple can notify your device when someone sends you a friend request. The nightly step reminders are scheduled on your iPhone and send no data anywhere. You can turn notifications off in the game's Settings or in iPhone Settings &gt; Notifications.</p>
-<p>Other players can see this data. It is used only for in-game battles. Please don't use your real name or personal information as your character name.</p>
+</section>
+
+<section>
+<h2>3. Leaderboards, friends and the arena</h2>
+<p>So other players can see rankings, add you as a friend and challenge your hero, the app stores the following in the Apple iCloud CloudKit public database and Google Firebase (Cloud Firestore):</p>
+<ul>
+  <li>Player IDs: your anonymous Firebase account ID; on iPhone, also your Game Center player ID (an ID Apple creates for this game, not your Apple ID)</li>
+  <li>The hero name you chose (offensive words are replaced with ＊), level, power, arena rating, lifetime gold earned and platform (iPhone/Android)</li>
+  <li>Your hero's stats, gear, skills and appearance</li>
+  <li>Total steps claimed in the game this week</li>
+  <li>Friend code, friend requests and cheers (who sent them to whom, when, and hero names)</li>
+  <li>Gifts sent to friends, and the plants and fruit trees on your hero's head (who sent them to whom, and when)</li>
+  <li>Battle records (who challenged whom, the result and rating change)</li>
+</ul>
+<p>This data is visible to other players and is used only for rankings and battles. Please don't use your real name or personal information as your hero name. You can long-press a player in the leaderboard or arena to report or block them; your block list stays on your device and can be undone in Settings. We review reports promptly and remove inappropriate names or data when needed.</p>
+<p>If you turn on notifications, the app stores this device's push token in Firebase (and on iPhone also registers with CloudKit), so Apple or Google can notify you when a friend cheers, invites or challenges you. Nightly step reminders are scheduled on your phone and send no data. You can turn notifications off in the game's settings or your phone's settings.</p>
+</section>
+
+<section>
+<h2>4. Game Center (iPhone)</h2>
+<p>If you sign in to Game Center, the app sends your power, weekly steps, arena rating and lifetime gold to Game Center leaderboards and reports achievement progress. In Apple's Game Center screens, other players see your Game Center name and scores. Game Center is provided by Apple and covered by Apple's Privacy Policy.</p>
 </section>
 
 <section>
 <h2>5. Purchases</h2>
-<p>In-app purchases are handled by the Apple App Store. We never receive your payment information — only whether a purchase succeeded.</p>
+<p>In-app purchases are handled by the Apple App Store or Google Play. We never receive your payment details, only whether a purchase succeeded. When a purchase succeeds, the item, price and currency are recorded in Google Firebase Analytics (see section 7) to measure the game's revenue.</p>
 </section>
 
 <section>
 <h2>6. Ads</h2>
-<p>In the game you can choose to "watch an ad" for extra rewards. Ads are provided by Google AdMob. We request <b>non-personalized ads</b> only, we don't ask to track your activity across other apps or websites, and we don't show a tracking permission prompt. Google may collect device information (such as device model, operating system, approximate region and ad interactions) to show ads, measure performance and prevent fraud. See <a href="https://policies.google.com/technologies/ads">how Google uses information from sites or apps that use its services</a>. Where required (for example, in Europe), the app will ask for your consent first, and you can change it anytime under "Settings &gt; Ad Privacy Settings" in the game.</p>
-<p>This game does not use any third-party analytics tools.</p>
+<p>You can choose to watch ads for extra rewards. Ads are provided by Google AdMob. We only request non-personalized ads and don't ask to track your activity across other apps or websites. Google may collect device information (such as device model, operating system, approximate region, ad interactions and the Android advertising ID) to serve ads, measure performance and prevent fraud. See <a href="https://policies.google.com/technologies/ads">How Google uses information from sites or apps that use its services</a>. On iPhone, where required (for example in Europe), the app asks for your consent first.</p>
 </section>
 
 <section>
-<h2>7. Children</h2>
-<p>This game is not designed for children under 13, and we do not knowingly collect personal information from children.</p>
+<h2>7. Revenue measurement (Google Firebase Analytics)</h2>
+<p>To measure the game's revenue, the app uses Google Firebase Analytics to record purchases (item, price, currency), ad views and basic usage (such as how often the app is opened, device model, OS version and approximate region), together with a random ID that Firebase creates for this device. This data is not linked to your hero name or account. We don't collect advertising IDs (IDFA on iPhone, advertising ID on Android), don't use it for personalized ads and never show a tracking prompt. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
 </section>
 
 <section>
-<h2>8. Deleting your data</h2>
-<p>Deleting the app deletes your local save. To delete your clone, battle records and friend data in the cloud, tell us your in-game character name through the contact method below and we'll help.</p>
+<h2>8. Children</h2>
+<p>This game is not directed at children under 13 and does not knowingly collect personal information from children.</p>
 </section>
 
 <section>
-<h2>9. Changes and contact</h2>
-<p>If this policy changes, we'll update this page and its effective date. If you have any questions, please email us at <a href="mailto:wowow159684123@gmail.com">wowow159684123@gmail.com</a>.</p>
+<h2>9. Deleting your data</h2>
+<p>Deleting the app deletes the save on your device. To delete your cloud backup, hero, leaderboard, battle, friend and Google account link data, email <a href="mailto:wowow159684123@gmail.com">wowow159684123@gmail.com</a> with your hero name and friend code (shown in the arena or leaderboard). We'll take care of it as soon as we can.</p>
 </section>
 
-<p class="dim">© 2026 Shao Chu Chen. All rights reserved.</p>
+<section>
+<h2>10. Changes and contact</h2>
+<p>If this policy changes, we'll update this page and the effective date. For any questions, email <a href="mailto:wowow159684123@gmail.com">wowow159684123@gmail.com</a>.</p>
+</section>
+
+<p class="dim">© 2026 陳紹楚 All rights reserved</p>
 </main>
 </body>
 </html>
